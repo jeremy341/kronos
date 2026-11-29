@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# Competition data: the haggle runner supplies train.csv and test.csv next to predict.py
+train.csv
+test.csv
+predictions.csv
