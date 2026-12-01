@@ -5,3 +5,4 @@ __pycache__/
 train.csv
 test.csv
 predictions.csv
+catboost_info/
